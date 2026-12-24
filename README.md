@@ -1,5 +1,10 @@
 ### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
+I maintain [TechDep (Technology Dependency Atlas)](https://techdep.org/), an open database of ownership, investment and supply relationships in digital technology. Each record links to its source.
+
+[Explore the database](https://techdep.org/database) · [Methodology](https://techdep.org/methodology) · [Research data on Zenodo](https://doi.org/10.5281/zenodo.25400119) · [GitHub releases](https://github.com/aregvarda/techdep-data/releases)
+
+
 ```swift
 
 import Foundation
